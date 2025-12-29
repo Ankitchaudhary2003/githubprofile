@@ -1,0 +1,9 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column; /* page ke elements top to bottom */
+  align-items: center;    /* horizontally center */
+  justify-content: flex-start; /* start from top */
+}

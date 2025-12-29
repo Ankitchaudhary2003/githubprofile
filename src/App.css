@@ -1,0 +1,20 @@
+
+.boD {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+.header{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: cadetblue;
+}
+.footer{
+   display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: cadetblue;
+
+}
